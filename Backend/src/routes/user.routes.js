@@ -3,7 +3,7 @@ const express = require("express");
 const router = express.Router();
 
 const protect = require("../middleware/auth.middleware");
-const User = require("../models/User");
+const User = require("../models/user");
 
 router.get("/profile", protect, async (req, res) => {
     try {
